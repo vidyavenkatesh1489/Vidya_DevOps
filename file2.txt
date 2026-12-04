@@ -1,0 +1,1 @@
+git rebase rewrites your branch history by moving your local commits on top of another branch.
