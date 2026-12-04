@@ -1,0 +1,1 @@
+ downloads remote changes without altering your local files, whereas git pull downloads remote changes and immediately merges them into your active branch. In short, git pull is a shortcut that runs git fetch followed by git merge.
